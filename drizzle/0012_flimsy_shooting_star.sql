@@ -1,0 +1,1 @@
+ALTER TABLE "wallet_transactions" ADD COLUMN "provider_transaction_id" varchar(255);

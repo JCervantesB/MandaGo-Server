@@ -1,0 +1,15 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": ".e2e-spec.ts$",
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "transformIgnorePatterns": [
+    "node_modules/(?!(better-auth|@better-auth)/)"
+  ],
+  "moduleNameMapper": {
+    "^better-auth/(.*)$": "<rootDir>/../node_modules/better-auth/dist/$1"
+  }
+}
