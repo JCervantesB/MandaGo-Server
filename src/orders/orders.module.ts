@@ -14,6 +14,8 @@ import { OrderWorkflowService } from './order-workflow.service';
 import { OrderDeliveryService } from './order-delivery.service';
 import { OrderStateMachine } from './order-state-machine';
 import { OrderOfferService } from './order-offer.service';
+import { OrderExpirationService } from './order-expiration.service';
+import { ExpirationCron } from './expiration-cron';
 import { NotificationsModule } from '../notifications/notifications.module';
 
 @Module({
@@ -28,7 +30,9 @@ import { NotificationsModule } from '../notifications/notifications.module';
     OrderDeliveryService,
     OrderStateMachine,
     OrderOfferService,
+    OrderExpirationService,
+    ExpirationCron,
   ],
-  exports: [OrdersService, DriverMatcherService, OrderOfferService],
+  exports: [OrdersService, DriverMatcherService, OrderOfferService, OrderExpirationService],
 })
 export class OrdersModule {}

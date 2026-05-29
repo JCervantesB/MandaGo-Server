@@ -364,6 +364,8 @@ export const orders = pgTable('orders', {
   driverEarning: integer('driver_earning').default(35),
   createdAt: timestamp('created_at').defaultNow().notNull(),
   updatedAt: timestamp('updated_at').defaultNow().notNull(),
+  reofferedAt: timestamp('reoffered_at'),
+  expiresAt: timestamp('expires_at'),
 });
 
 /**
